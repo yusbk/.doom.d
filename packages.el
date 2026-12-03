@@ -80,3 +80,5 @@
 
 (when (package! quarto-mode)
   (package! request))
+
+(package! try)

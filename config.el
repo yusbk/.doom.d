@@ -298,6 +298,11 @@
 ;; P p            ; push
 ;; b k temp       ; delete temp
 
+;; Enable gravatars when viewing commits
+(with-eval-after-load 'magit
+  (setq magit-revision-show-gravatars '("^Author:     " . "^Commit:     ")))
+
+
 ;;; =============================
 ;;; Focus Mode
 ;;; =============================
@@ -1119,6 +1124,9 @@ If DIR-PATH-ONLY-P is non-nil, copy only the directory path."
        (progn
          (message "File path copied: %s" fpath)
          fpath)))))
+
+;; try any package with M-x try
+(use-package! try)
 
 ;;; ============================
 ;;; External settings
