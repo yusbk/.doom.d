@@ -263,6 +263,15 @@
  "gpushs" "git push origin master --recurse-submodules=on-demand"
  "gpulls" "git pull --recurse-submodules")
 
+
+;;; ===========================
+;;; Magit
+;;; ===========================
+
+;; Enable gravatars when viewing commits
+(with-eval-after-load 'magit
+  (setq magit-revision-show-gravatars '("^Author:     " . "^Commit:     ")))
+
 ;; ;; Husk settings
 ;; ;---------------
 ;; git config --global pull.rebase true
@@ -297,11 +306,6 @@
 ;; m -f m         ; fast-forward merge temp
 ;; P p            ; push
 ;; b k temp       ; delete temp
-
-;; Enable gravatars when viewing commits
-(with-eval-after-load 'magit
-  (setq magit-revision-show-gravatars '("^Author:     " . "^Commit:     ")))
-
 
 ;;; =============================
 ;;; Focus Mode
